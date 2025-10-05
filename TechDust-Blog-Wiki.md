@@ -1,4 +1,4 @@
-Techdust
+TechDust
 
 Techdust is a forward-thinking tech publication dedicated to exploring the latest in software, startups, artificial intelligence (AI), web development, and digital innovation. We break down complex tech topics into simple, actionable insights for developers, creators, entrepreneurs, and tech enthusiasts.
 
