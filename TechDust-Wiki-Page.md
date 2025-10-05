@@ -22,9 +22,9 @@ Web & App Development: Frontend, backend, and full-stack best practices.
 
 We’ve published trusted reviews and tech analyses on digital platforms and products such as:
 
-https://abokidollar.com – Your reliable hub for real-time black market and CBN currency exchange rates in Nigeria and across Africa.
+[Aboki Dollar](https://abokidollar.com) – Your reliable hub for real-time black market and CBN currency exchange rates in Nigeria and across Africa.
 
-https://ytveed.com – A free YouTube toolkit offering video downloaders, tag generators, keyword finders, and thumbnail downloaders.
+[Ytveed](https://ytveed.com) – A free YouTube toolkit offering video downloaders, tag generators, keyword finders, and thumbnail downloaders.
 
 [Reviewi](https://reviewi.app) – A platform that helps African SMEs claim and manage business reviews to build customer trust and online visibility.
 
